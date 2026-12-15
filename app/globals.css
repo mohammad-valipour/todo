@@ -1,1 +1,223 @@
 @import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+    /* Typography */
+    --font-sans: "Vazirmatn", sans-serif;
+    --font-heading: "Vazirmatn", sans-serif;
+
+    /* Radius */
+    --radius-xs: calc(var(--radius) * 0.4);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+
+    /* Brand */
+    --color-primary: var(--primary);
+    --color-primary-hover: var(--primary-hover);
+    --color-primary-foreground: var(--primary-foreground);
+
+    /* Background */
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+
+    /* Surfaces */
+    --color-surface: var(--surface);
+    --color-surface-muted: var(--surface-muted);
+    --color-surface-hover: var(--surface-hover);
+
+    /* Borders */
+    --color-border: var(--border);
+    --color-border-strong: var(--border-strong);
+
+    /* Inputs */
+    --color-input: var(--input);
+    --color-placeholder: var(--placeholder);
+    --color-ring: var(--ring);
+
+    /* Text */
+    --color-muted-foreground: var(--muted-foreground);
+
+    /* Accent */
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+
+    /* Status */
+    --color-success: var(--success);
+    --color-success-bg: var(--success-bg);
+
+    --color-warning: var(--warning);
+    --color-warning-bg: var(--warning-bg);
+
+    --color-info: var(--info);
+    --color-info-bg: var(--info-bg);
+
+    --color-danger: var(--danger);
+    --color-danger-bg: var(--danger-bg);
+}
+
+/* ==========================================================
+   Light Theme
+========================================================== */
+
+:root {
+    color-scheme: light;
+
+    /* Brand */
+    --primary: #4F46E5;
+    --primary-hover: #4338CA;
+    --primary-foreground: #FFFFFF;
+
+    /* Background */
+    --background: #F8FAFC;
+    --foreground: #0F172A;
+
+    /* Surfaces */
+    --surface: #FFFFFF;
+    --surface-muted: #F1F5F9;
+    --surface-hover: #EEF2FF;
+
+    /* Borders */
+    --border: #E2E8F0;
+    --border-strong: #CBD5E1;
+
+    /* Inputs */
+    --input: #FFFFFF;
+    --placeholder: #94A3B8;
+    --ring: #818CF8;
+
+    /* Text */
+    --muted-foreground: #64748B;
+
+    /* Accent */
+    --accent: #EEF2FF;
+    --accent-foreground: #3730A3;
+
+    /* Status */
+    --success: #15803D;
+    --success-bg: #DCFCE7;
+
+    --warning: #B45309;
+    --warning-bg: #FEF3C7;
+
+    --info: #1D4ED8;
+    --info-bg: #DBEAFE;
+
+    --danger: #B91C1C;
+    --danger-bg: #FEE2E2;
+
+    /* Radius */
+    --radius: 0.75rem;
+}
+
+/* ==========================================================
+   Dark Theme
+========================================================== */
+
+.dark {
+    color-scheme: dark;
+
+    /* Brand */
+    --primary: #818CF8;
+    --primary-hover: #A5B4FC;
+    --primary-foreground: #1E1B4B;
+
+    /* Background */
+    --background: #0B1020;
+    --foreground: #F1F5F9;
+
+    /* Surfaces */
+    --surface: #121A2B;
+    --surface-muted: #1B263B;
+    --surface-hover: #242F48;
+
+    /* Borders */
+    --border: #29364D;
+    --border-strong: #3B4B66;
+
+    /* Inputs */
+    --input: #121A2B;
+    --placeholder: #64748B;
+    --ring: #A5B4FC;
+
+    /* Text */
+    --muted-foreground: #94A3B8;
+
+    /* Accent */
+    --accent: #24234B;
+    --accent-foreground: #C7D2FE;
+
+    /* Status */
+    --success: #4ADE80;
+    --success-bg: #123523;
+
+    --warning: #FBBF24;
+    --warning-bg: #3B2A12;
+
+    --info: #60A5FA;
+    --info-bg: #142D4B;
+
+    --danger: #F87171;
+    --danger-bg: #3B1C24;
+}
+
+/* ==========================================================
+   Base Styles
+========================================================== */
+
+@layer base {
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+        border-color: var(--border);
+    }
+
+    html {
+        font-family: var(--font-sans);
+        scroll-behavior: smooth;
+    }
+
+    body {
+        min-height: 100vh;
+        background-color: var(--background);
+        color: var(--foreground);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    button,
+    input,
+    textarea,
+    select {
+        font: inherit;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+        color: var(--placeholder);
+    }
+
+    button,
+    a,
+    input,
+    textarea,
+    select {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--ring);
+        outline-offset: 2px;
+    }
+
+    ::selection {
+        background-color: var(--primary);
+        color: var(--primary-foreground);
+    }
+}

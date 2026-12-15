@@ -1,6 +1,7 @@
 import type {Metadata} from "next";
 import {Vazirmatn} from "next/font/google";
 import "./globals.css";
+import SidebarLayout from "@/components/layout/sidebar/sidebar_layout";
 
 const vazirmtn = Vazirmatn({
     variable: "--vazirmtn",
@@ -16,8 +17,13 @@ export const metadata: Metadata = {
 export default function RootLayout({children}: LayoutProps<"/">) {
     return (
         <html lang="fa" dir="rtl" className={`${vazirmtn.variable} h-full antialiased`}>
-        <body className="min-h-full flex flex-col">
-        {children}
+        <body className="flex min-h-screen bg-background">
+
+        <SidebarLayout/>
+
+        <main className="min-w-0 flex-1">
+            {children}
+        </main>
         </body>
         </html>
     );
