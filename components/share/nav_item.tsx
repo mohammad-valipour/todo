@@ -37,7 +37,7 @@ export default function NavItem({showType}: NavItemProps) {
 
             case "mobile":
                 return (
-                    <ul className="fixed inset-x-0 bottom-0 z-50  flex justify-around items-center p-2 border-t border-border rounded-xl bg-surface/95 md:hidden">
+                    <ul className="fixed inset-x-0 bottom-0 z-50  flex justify-around items-center p-2 border-t border-border rounded-xl bg-surface md:hidden">
                         {
                             NAV_ITEMS.map(item =>
                                 <Link
@@ -46,7 +46,7 @@ export default function NavItem({showType}: NavItemProps) {
                                     className={`${isActive(item.href, pathname)
                                         ? "bg-accent font-semibold text-accent-foreground"
                                         : "text-muted-foreground hover:bg-surface-hover hover:text-foreground"}
-                                        h-14 flex flex-col gap-1 justify-center items-center rounded-lg text-sm p-3`}
+                                        h-14 w-20 flex flex-col gap-1 justify-center items-center rounded-lg text-xs font-light text-nowrap p-3`}
                                 >
                                     <item.icon size={19} className="shrink-0"/>
                                     <span>{item.label}</span>
