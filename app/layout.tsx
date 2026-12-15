@@ -1,7 +1,8 @@
 import type {Metadata} from "next";
 import {Vazirmatn} from "next/font/google";
 import "./globals.css";
-import SidebarLayout from "@/components/layout/sidebar/sidebar_layout";
+import SidebarLayout from "@/components/layout/sidebar_layout";
+import HeaderLayout from "@/components/layout/header_layout";
 
 const vazirmtn = Vazirmatn({
     variable: "--vazirmtn",
@@ -22,6 +23,7 @@ export default function RootLayout({children}: LayoutProps<"/">) {
         <SidebarLayout/>
 
         <main className="min-w-0 flex-1">
+            <HeaderLayout/>
             {children}
         </main>
         </body>
