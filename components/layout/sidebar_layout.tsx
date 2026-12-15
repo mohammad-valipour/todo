@@ -5,11 +5,13 @@ import {
     Plus,
 } from "lucide-react";
 import NavItem from "@/components/share/nav_item";
+import AddTodoButton from "@/components/share/add_todo_button";
 
 export default function SidebarLayout() {
     return (
         <>
-            <aside className="hidden md:flex flex-col sticky top-0 w-70 h-dvh shrink-0 border-l border-border bg-surface p-4">
+            <aside
+                className="hidden md:flex flex-col sticky top-0 w-70 h-dvh shrink-0 border-l border-border bg-surface p-4">
                 {/* Header */}
                 <div className="flex h-19 shrink-0 items-center justify-between border-b border-border">
                     <Logo/>
@@ -17,12 +19,7 @@ export default function SidebarLayout() {
 
                 {/* Create Task */}
                 <div className="mt-6">
-                    <button
-                        className="flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-primary px-3 py-6 text-sm font-semibold text-primary-foreground hover:bg-primary-hover cursor-pointer"
-                    >
-                        <Plus size={19} strokeWidth={2.5}/>
-                        <span>کار جدید</span>
-                    </button>
+                    <AddTodoButton/>
                 </div>
 
                 {/* Navigation */}
