@@ -12,7 +12,7 @@ export default function UpcomingTodoTemplates() {
     return (
         <main
             className="w-full bg-surface rounded-xl border border-border flex flex-col justify-between items-start gap-4 p-4">
-            <SectionHeader title="کارهای امروز" count={todos.length}/>
+            <SectionHeader title="کارهای آینده" count={todos.length}/>
             <TodoToolbar/>
             <TodoList data={todos}/>
         </main>
