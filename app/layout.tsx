@@ -26,7 +26,7 @@ export default function RootLayout({children}: LayoutProps<"/">) {
         <main className="min-w-0 flex-1">
             <HeaderLayout/>
             <TopbarLayout/>
-            <section className="px-2 md:px-0">
+            <section className="px-6">
                 {children}
             </section>
         </main>
