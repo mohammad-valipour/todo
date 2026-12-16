@@ -1,7 +1,5 @@
-export default function Home() {
-    return (
-        <div>
+import AllTodoTemplates from "@/features/panel/all_todo/templates/all_todo_templates";
 
-        </div>
-    );
+export default function Home() {
+    return <AllTodoTemplates/>;
 }
