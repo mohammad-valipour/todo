@@ -1,6 +1,6 @@
 import {TodoType} from "@/types/todo_types";
 import {CalendarDays, Check, Pencil, Trash2} from "lucide-react";
-import {persianDate} from "@/lib/persian_format";
+import {persianDate} from "@/lib/date_format";
 import {PriorityBadge} from "@/components/share/priority_badge";
 
 interface TodoItemCardProps {
