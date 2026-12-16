@@ -37,7 +37,7 @@ export default function NavItem({showType}: NavItemProps) {
 
             case "mobile":
                 return (
-                    <ul className="fixed inset-x-0 bottom-0 z-50  flex justify-around items-center p-2 border-t border-border rounded-xl bg-surface md:hidden">
+                    <ul className="fixed inset-x-0 bottom-0 z-50  flex justify-around items-center p-2 border-t border-border rounded-xl bg-surface lg:hidden">
                         {
                             NAV_ITEMS.map(item =>
                                 <Link
