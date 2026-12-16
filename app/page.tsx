@@ -1,5 +1,5 @@
-import AllTodoTemplates from "@/features/panel/all_todo/templates/all_todo_templates";
+import HomeTemplates from "@/features/wesite/home/templates/home_templates";
 
 export default function Home() {
-    return <AllTodoTemplates/>;
+    return <HomeTemplates/>
 }

@@ -1,9 +1,5 @@
 import Logo from "@/components/share/logo";
-import {
-    ListTodo,
-    LogOut,
-    Plus,
-} from "lucide-react";
+import {ListTodo, LogOut,} from "lucide-react";
 import NavItem from "@/components/share/nav_item";
 import AddTodoButton from "@/components/share/add_todo_button";
 
@@ -14,7 +10,7 @@ export default function SidebarLayout() {
                 className="hidden lg:flex flex-col sticky top-0 w-70 h-dvh shrink-0 border-l border-border bg-surface p-4">
                 {/* Header */}
                 <div className="flex h-19 shrink-0 items-center justify-between border-b border-border">
-                    <Logo/>
+                    <Logo href="/panel/all"/>
                 </div>
 
                 {/* Create Task */}
