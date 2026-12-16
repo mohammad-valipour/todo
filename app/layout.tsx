@@ -3,6 +3,7 @@ import {Vazirmatn} from "next/font/google";
 import "./globals.css";
 import SidebarLayout from "@/components/layout/sidebar_layout";
 import HeaderLayout from "@/components/layout/header_layout";
+import TopbarLayout from "@/components/layout/topbar_layout";
 
 const vazirmtn = Vazirmatn({
     variable: "--vazirmtn",
@@ -24,7 +25,10 @@ export default function RootLayout({children}: LayoutProps<"/">) {
 
         <main className="min-w-0 flex-1">
             <HeaderLayout/>
-            {children}
+            <TopbarLayout/>
+            <section className="px-2 md:px-0">
+                {children}
+            </section>
         </main>
         </body>
         </html>
