@@ -41,8 +41,8 @@ export default function RegisterForm() {
                 </label>
 
                 <input
-                    id="username"
-                    name="username"
+                    id="userName"
+                    name="userName"
                     type="text"
                     autoComplete="username"
                     placeholder="نام کاربری خود را وارد کنید"

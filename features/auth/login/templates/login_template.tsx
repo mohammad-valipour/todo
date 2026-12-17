@@ -2,6 +2,7 @@ import Link from "next/link";
 
 import LoginButton from "@/features/auth/login/components/login_button";
 import LoginForm from "@/features/auth/login/components/login_form";
+import {loginActions} from "@/features/auth/login/actions/login_actions";
 
 export default function LoginTemplates() {
     return (
@@ -18,7 +19,7 @@ export default function LoginTemplates() {
                     </p>
                 </div>
 
-                <form className="space-y-5">
+                <form action={loginActions} className="space-y-5">
                     <LoginForm/>
                     <LoginButton/>
                 </form>
