@@ -2,6 +2,7 @@ import Link from "next/link";
 
 import RegisterButton from "@/features/auth/register/components/register_button";
 import RegisterForm from "@/features/auth/register/components/register_form";
+import {registerActions} from "@/features/auth/register/actions/register_actions";
 
 export default function RegisterTemplates() {
     return (
@@ -17,7 +18,7 @@ export default function RegisterTemplates() {
                     </p>
                 </div>
 
-                <form className="space-y-5">
+                <form action={registerActions} className="space-y-5">
                     <RegisterForm/>
                     <RegisterButton/>
                 </form>
