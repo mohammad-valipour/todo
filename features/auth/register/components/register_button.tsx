@@ -1,11 +1,8 @@
 "use client";
 
-import {useFormStatus} from "react-dom";
 import {LoaderCircle} from "lucide-react";
 
-export default function RegisterButton() {
-    const {pending} = useFormStatus();
-
+export default function RegisterButton({pending}: { pending: boolean }) {
     return (
         <button
             type="submit"
@@ -14,7 +11,7 @@ export default function RegisterButton() {
         >
             {
                 pending
-                    ? <p><LoaderCircle className="h-4 w-4 animate-spin"/>در حال ثبت نام...</p>
+                    ? <span className="flex items-center justify-center gap-2"><LoaderCircle className="h-4 w-4 animate-spin"/>در حال ثبت نام...</span>
                     : "ثبت نام"
             }
         </button>

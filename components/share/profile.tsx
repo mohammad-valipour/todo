@@ -1,22 +1,18 @@
-import Image from "next/image";
+import Link from "next/link";
+import {ROUTES} from "@/constants/routes_constants";
 
-export default function Profile() {
+export default function Profile({fullName}: { fullName: string }) {
     return (
-        <section className="flex justify-center items-center gap-4">
-            {/* Avatar Image */}
-            <div className="relative size-14 border border-primary rounded-lg bg-white">
-                <Image
-                    src="/images/avatar.png"
-                    alt="profile image"
-                    fill
-                    className="object-cover rounded-lg"
-                />
-            </div>
+        <Link href={ROUTES.PROFILE} className="flex justify-center items-center gap-4">
+            <span aria-hidden
+                  className="flex size-14 items-center justify-center rounded-lg border border-primary bg-accent text-xl font-bold text-accent-foreground">
+                {fullName.charAt(0)}
+            </span>
 
-            <div className="flex flex-col justify-center items-start">
-                <span className="font-normal">محمد ولیپور</span>
+            <span className="flex flex-col justify-center items-start">
+                <span className="font-normal">{fullName}</span>
                 <span className="text-muted-foreground text-xs">حساب شخصی</span>
-            </div>
-        </section>
+            </span>
+        </Link>
     );
 }

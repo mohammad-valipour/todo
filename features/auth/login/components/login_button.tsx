@@ -1,10 +1,8 @@
 "use client";
 
-import {useFormStatus} from "react-dom";
 import {LoaderCircle} from "lucide-react";
 
-export default function LoginButton() {
-    const {pending} = useFormStatus();
+export default function LoginButton({pending}: { pending: boolean }) {
     return (
         <button
             type="submit"
@@ -13,7 +11,7 @@ export default function LoginButton() {
         >
             {
                 pending
-                    ? <p><LoaderCircle className="h-4 w-4 animate-spin"/> در حال ورود...</p>
+                    ? <span className="flex items-center justify-center gap-2"><LoaderCircle className="h-4 w-4 animate-spin"/> در حال ورود...</span>
                     : "ورود"
             }
         </button>

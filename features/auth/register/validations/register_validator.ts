@@ -12,6 +12,7 @@ export const registerSchema = z.object({
     userName: z
         .string()
         .trim()
+        .min(3, {error: "نام کاربری باید حداقل 3 کاراکتر داشته باشد"})
         .toLowerCase(),
     password: z
         .string()

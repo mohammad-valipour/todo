@@ -16,5 +16,10 @@ export const userRepository = {
     async create(data: UserType) {
         await connectToMongo();
         return User.create(data);
+    },
+
+    async update(id: string, data: Pick<UserType, "firstName" | "lastName">) {
+        await connectToMongo();
+        return User.findByIdAndUpdate(id, data);
     }
 }

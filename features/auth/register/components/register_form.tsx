@@ -36,7 +36,7 @@ export default function RegisterForm() {
             </div>
 
             <div className="space-y-1.5">
-                <label htmlFor="username" className="block text-sm font-medium">
+                <label htmlFor="userName" className="block text-sm font-medium">
                     نام کاربری
                 </label>
 
@@ -60,6 +60,7 @@ export default function RegisterForm() {
                     id="password"
                     name="password"
                     type="password"
+                    minLength={8}
                     autoComplete="new-password"
                     placeholder="رمز عبور خود را وارد کنید"
                     required

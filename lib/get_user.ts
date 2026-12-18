@@ -1,4 +1,5 @@
 import { cookies } from "next/headers";
+import { io } from "next/cache";
 import jwt from "jsonwebtoken";
 
 import { connectToMongo } from "@/database/mongodb";
@@ -11,7 +12,13 @@ export default async function getUser() {
     if (!token) return null;
 
     try {
-        const payload = jwt.verify(token, process.env.JWT_SECRET!) as jwt.JwtPayload;
+        // جلوگیری از اجرای Date.now در زمان prerender
+        await io();
+
+        const payload = jwt.verify(
+            token,
+            process.env.JWT_SECRET!
+        ) as jwt.JwtPayload;
 
         if (!payload.userID) return null;
 

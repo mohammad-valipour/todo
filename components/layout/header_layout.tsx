@@ -1,11 +1,15 @@
 import Profile from "@/components/share/profile";
 import HeaderActions from "@/components/share/header_actions";
 
-export default function HeaderLayout() {
+interface HeaderLayoutProps {
+    fullName: string;
+}
+
+export default function HeaderLayout({fullName}: HeaderLayoutProps) {
     return (
         <header className="w-full h-fit flex justify-between items-center p-4 border-b border-border bg-surface">
             {/* Profile */}
-            <Profile/>
+            <Profile fullName={fullName}/>
 
             {/* Actions */}
             <HeaderActions/>

@@ -1,10 +1,17 @@
+"use client";
+
 import Link from "next/link";
 
 import RegisterButton from "@/features/auth/register/components/register_button";
 import RegisterForm from "@/features/auth/register/components/register_form";
-import {registerActions} from "@/features/auth/register/actions/register_actions";
+import {useRegister} from "@/queries/auth_queries";
 
 export default function RegisterTemplates() {
+    const {mutate, data, isPending, isError} = useRegister();
+    const error = data?.error ?? (isError ? "ارتباط با سرور برقرار نشد." : null);
+    // تا رفتن به پنل، دکمه قفل بماند
+    const busy = isPending || data?.error === null;
+
     return (
         <main className="w-full mx-auto flex items-center justify-center px-4 py-10">
             <section className="w-full max-w-md space-y-6 rounded-2xl border border-border bg-surface p-6 sm:p-8">
@@ -18,9 +25,17 @@ export default function RegisterTemplates() {
                     </p>
                 </div>
 
-                <form action={registerActions} className="space-y-5">
+                <form
+                    method="post"
+                    onSubmit={event => {
+                        event.preventDefault();
+                        mutate(new FormData(event.currentTarget));
+                    }}
+                    className="space-y-5"
+                >
                     <RegisterForm/>
-                    <RegisterButton/>
+                    {error && <p role="alert" className="text-sm text-danger">{error}</p>}
+                    <RegisterButton pending={busy}/>
                 </form>
 
                 <div className="text-center text-sm text-muted-foreground">

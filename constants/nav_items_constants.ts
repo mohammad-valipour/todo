@@ -8,7 +8,6 @@ export const NAV_ITEMS: NavItemType[] = [
         label: "همه کارها",
         icon: LayoutDashboard,
         href: ROUTES.ALL,
-        count: 10,
     },
     {
         id: "today",
@@ -27,13 +26,11 @@ export const NAV_ITEMS: NavItemType[] = [
         label: "عقب‌افتاده",
         icon: AlertCircle,
         href: ROUTES.OVERDUE,
-        count: 2,
     },
     {
         id: "completed",
         label: "انجام‌شده‌ها",
         icon: CheckCircle2,
         href: ROUTES.COMPLETED,
-        count: 8,
     },
 ];

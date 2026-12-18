@@ -4,7 +4,7 @@ export default function LoginForm() {
     return (
         <div className="space-y-4">
             <div className="space-y-1.5">
-                <label htmlFor="username" className="block text-sm font-medium">
+                <label htmlFor="userName" className="block text-sm font-medium">
                     نام کاربری
                 </label>
 

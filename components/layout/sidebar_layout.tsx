@@ -2,6 +2,7 @@ import Logo from "@/components/share/logo";
 import {ListTodo, LogOut,} from "lucide-react";
 import NavItem from "@/components/share/nav_item";
 import AddTodoButton from "@/components/share/add_todo_button";
+import LogoutButton from "@/components/share/logout_button";
 
 export default function SidebarLayout() {
     return (
@@ -44,12 +45,7 @@ export default function SidebarLayout() {
                 </section>
 
                 {/* Footer */}
-                <button
-                    className="mt-2 h-10 w-full flex items-center gap-3 rounded-lg px-3 py-6 text-sm transition-colors hover:bg-danger-bg text-danger cursor-pointer"
-                >
-                    <LogOut size={18}/>
-                    <span>خروج از حساب</span>
-                </button>
+                <LogoutButton/>
             </aside>
 
             <NavItem showType="mobile"/>

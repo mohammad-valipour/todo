@@ -1,10 +1,17 @@
+"use client";
+
 import Link from "next/link";
 
 import LoginButton from "@/features/auth/login/components/login_button";
 import LoginForm from "@/features/auth/login/components/login_form";
-import {loginActions} from "@/features/auth/login/actions/login_actions";
+import {useLogin} from "@/queries/auth_queries";
 
 export default function LoginTemplates() {
+    const {mutate, data, isPending, isError} = useLogin();
+    const error = data?.error ?? (isError ? "ارتباط با سرور برقرار نشد." : null);
+    // تا رفتن به پنل، دکمه قفل بماند
+    const busy = isPending || data?.error === null;
+
     return (
         <main className="w-full mx-auto flex items-center justify-center px-4 py-10">
             <section
@@ -19,9 +26,17 @@ export default function LoginTemplates() {
                     </p>
                 </div>
 
-                <form action={loginActions} className="space-y-5">
+                <form
+                    method="post"
+                    onSubmit={event => {
+                        event.preventDefault();
+                        mutate(new FormData(event.currentTarget));
+                    }}
+                    className="space-y-5"
+                >
                     <LoginForm/>
-                    <LoginButton/>
+                    {error && <p role="alert" className="text-sm text-danger">{error}</p>}
+                    <LoginButton pending={busy}/>
                 </form>
 
                 <div className="text-center text-sm text-muted-foreground">
