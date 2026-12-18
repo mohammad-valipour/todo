@@ -38,11 +38,11 @@
 
 | صفحه اصلی | پنل مدیریت وظایف |
 |---|---|
-| ![پیش‌نمایش صفحه اصلی کارا](docs/images/landing-page.png) | ![پیش‌نمایش پنل مدیریت کارا](docs/images/dashboard-desktop.png) |
+| ![پیش‌نمایش صفحه اصلی کارا]([docs/images/landing-page.png](https://cdn.imgurl.ir/uploads/v92927_.png)) | ![پیش‌نمایش پنل مدیریت کارا]([docs/images/dashboard-desktop.png](https://cdn.imgurl.ir/uploads/a421831_.png)) |
 
 **نمای موبایل**
 
-![پیش‌نمایش نسخه موبایل کارا](docs/images/dashboard-mobile.png)
+![پیش‌نمایش نسخه موبایل کارا]([docs/images/dashboard-mobile.png](https://cdn.imgurl.ir/uploads/b616664_.png))
 
 ## امکانات
 
