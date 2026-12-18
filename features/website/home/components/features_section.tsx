@@ -1,4 +1,4 @@
-import {FEATURES} from "@/features/wesite/home/data/home_data";
+import {FEATURES} from "@/features/website/home/data/home_data";
 
 export default function FeaturesSection() {
     return (

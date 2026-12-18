@@ -1,6 +1,6 @@
 import Link from "next/link";
 import {ArrowLeft, CheckCircle2, Sparkles} from "lucide-react";
-import DashboardPreview from "@/features/wesite/home/components/dashboard_preview";
+import DashboardPreview from "@/features/website/home/components/dashboard_preview";
 
 export default function HeroSection() {
     return (

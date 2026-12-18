@@ -1,4 +1,4 @@
-import {STEPS} from "@/features/wesite/home/data/home_data";
+import {STEPS} from "@/features/website/home/data/home_data";
 
 export default function StepsSection() {
     return (

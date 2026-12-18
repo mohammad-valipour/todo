@@ -1,5 +1,5 @@
 import {Check, CheckCircle2, ListTodo} from "lucide-react";
-import {SAMPLE_TODOS} from "@/features/wesite/home/data/home_data";
+import {SAMPLE_TODOS} from "@/features/website/home/data/home_data";
 
 export default function DashboardPreview() {
     return (
